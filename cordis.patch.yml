@@ -1,0 +1,5 @@
+# 每日用量统计 (duwg) — 补丁层。
+# insert 行同时完成 host 加载（lib/index.js）与 client roster（dsh.client 声明）。
+- insert:
+    - id: duwg
+      name: 'dsh-plugin-duwg'
