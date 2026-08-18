@@ -1,0 +1,10 @@
+# 强制所有文本文件使用 LF，避免 Windows CRLF 转换破坏 UTF-8 中文
+* text=auto eol=lf
+
+# JSON/YAML/JS 明确为 UTF-8 文本
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.js text eol=lf
+*.md text eol=lf
+*.LICENSE text eol=lf
